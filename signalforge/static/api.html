@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SignalForge · API reference</title><link rel="stylesheet" href="/static/styles.css"><link rel="stylesheet" href="/static/docs.css"><script defer src="/static/docs.js"></script></head>
+<body class="docs-body"><main class="docs-main"><a class="text-link" href="/">← Back to SignalForge</a><div class="page-heading"><div><div class="eyebrow">DEVELOPER REFERENCE · V1.0</div><h1>Research, programmatically<span>.</span></h1><p>JSON API on the same local origin. All examples use http://127.0.0.1:8000.</p></div><a class="button secondary" href="/openapi.json">OpenAPI specification ↗</a></div><section class="panel method-card"><h2>Run your first experiment</h2><p>POST to <code>/api/datasets/demo</code>, then use the returned dataset ID in a POST to <code>/api/runs</code>:</p><pre><code>{
+  "name": "Momentum baseline",
+  "dataset_id": "REPLACE_WITH_DATASET_ID",
+  "config": {
+    "strategy": "momentum",
+    "lookback": 20,
+    "fee_bps": 5,
+    "slippage_bps": 5
+  }
+}</code></pre><p>Send UTF-8 JSON with numeric parameters as numbers. Duplicate keys and unknown fields are rejected. Validation errors return 422; malformed JSON/framing 400; missing resources 404; body timeout 408; storage limits 409; requests above 2 MB 413; unsupported content 415; cross-origin API access 403; busy calculations 429; unavailable storage 503. This unauthenticated service is intended for one trusted local user on 127.0.0.1 or localhost. It performs historical paper simulations and has no live trading connection.</p></section><div id="api-reference" aria-live="polite">Loading API reference…</div><section class="panel method-card"><h2>Request schemas</h2><div id="api-schemas"></div></section></main></body></html>

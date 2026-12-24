@@ -1,0 +1,2104 @@
+{
+  "generated_at": "2026-12-15T13:37:12.386315+00:00",
+  "engine_version": "3.0.0",
+  "python": "3.13.12",
+  "data_kind": "synthetic",
+  "runs": [
+    {
+      "scenario": "zero_cost",
+      "strategy": "momentum",
+      "run_id": "091cdcc45f134638839f3e9ec821a949",
+      "created_at": "2026-12-15T13:37:12.743820+00:00",
+      "config": {
+        "strategy": "momentum",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 0.0,
+        "slippage_bps": 0.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.016465021914586996,
+        "annualized_return": -0.004898436778354967,
+        "sharpe": 0.03745856354137983,
+        "sortino": 0.0544657831156519,
+        "volatility": 0.14366990295320128,
+        "max_drawdown": -0.33006754499467056,
+        "calmar": -0.014840710189891769,
+        "number_of_trades": 34,
+        "win_rate": 0.23529411764705882,
+        "profit_factor": 0.6129364295091515,
+        "turnover": 70.0,
+        "annualized_turnover": 20.704225352112676,
+        "total_transaction_costs": 0.0,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 640,
+        "current_drawdown_duration": 640,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": 0.01998114731844473,
+            "annualized_return": 0.009804314655502565,
+            "sharpe": 0.13996536747076796,
+            "sortino": 0.20201035004144374,
+            "volatility": 0.15192848775645093,
+            "max_drawdown": -0.24668918674135923,
+            "calmar": 0.03974359308169384,
+            "number_of_trades": 19,
+            "win_rate": 0.21052631578947367,
+            "profit_factor": 0.5470823278431499,
+            "turnover": 40.0,
+            "annualized_turnover": 19.726027397260275,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 299,
+            "current_drawdown_duration": 299,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.13762726342691542,
+            "annualized_return": -0.19707067279410082,
+            "sharpe": -1.6795720308503361,
+            "sortino": -2.306720656834037,
+            "volatility": 0.12594788155970282,
+            "max_drawdown": -0.15125461965833972,
+            "calmar": -1.302906802048442,
+            "number_of_trades": 7,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 0.11547127853628752,
+            "turnover": 15.0,
+            "annualized_turnover": 22.235294117647058,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 169,
+            "current_drawdown_duration": 169,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": 0.11815663947017178,
+            "annualized_return": 0.17890167551730773,
+            "sharpe": 1.293439943325314,
+            "sortino": 2.049747401510188,
+            "volatility": 0.13419249091413926,
+            "max_drawdown": -0.11079157682006645,
+            "calmar": 1.6147588169798957,
+            "number_of_trades": 7,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 1.5963820321906337,
+            "turnover": 15.0,
+            "annualized_turnover": 22.105263157894736,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 94,
+            "current_drawdown_duration": 94,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": null,
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": 0.11815663947017178,
+          "annualized_return": 0.17890167551730773,
+          "sharpe": 1.293439943325314,
+          "sortino": 2.049747401510188,
+          "volatility": 0.13419249091413926,
+          "max_drawdown": -0.11079157682006645,
+          "calmar": 1.6147588169798957,
+          "number_of_trades": 7,
+          "win_rate": 0.2857142857142857,
+          "profit_factor": 1.5963820321906337,
+          "turnover": 15.0,
+          "annualized_turnover": 22.105263157894736,
+          "total_transaction_costs": 0.0,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 94,
+          "current_drawdown_duration": 94,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.0801318241574559,
+            "upper": 0.4333110909907779
+          },
+          "annualized_return": {
+            "lower": -0.11581533017894216,
+            "upper": 0.6997946951442546
+          },
+          "sharpe": {
+            "lower": -0.9095257240548117,
+            "upper": 3.8211545891449634,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.4186265917783637,
+          "upper": 0.7254815755062669
+        },
+        "annualized_return": {
+          "lower": -0.14821142833577391,
+          "upper": 0.17509253772305444
+        },
+        "sharpe": {
+          "lower": -1.039352634037683,
+          "upper": 1.1380090118894037,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close.",
+        "Final test segment has fewer than 10 completed trades; out-of-sample evidence is limited."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "zero_cost",
+      "strategy": "mean_reversion",
+      "run_id": "5f3321d676e5468e9e326830bc1cca6a",
+      "created_at": "2026-12-15T13:37:12.744756+00:00",
+      "config": {
+        "strategy": "mean_reversion",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 0.0,
+        "slippage_bps": 0.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.0856804359552982,
+        "annualized_return": -0.026146166006473917,
+        "sharpe": -0.12913184622187635,
+        "sortino": -0.18328667117958058,
+        "volatility": 0.13485195608482506,
+        "max_drawdown": -0.3634469106419624,
+        "calmar": -0.07193943665745157,
+        "number_of_trades": 35,
+        "win_rate": 0.5714285714285714,
+        "profit_factor": 0.8625103469492631,
+        "turnover": 70.0,
+        "annualized_turnover": 20.704225352112676,
+        "total_transaction_costs": 0.0,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 592,
+        "current_drawdown_duration": 592,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": 0.17643543766398923,
+            "annualized_return": 0.08342962336191623,
+            "sharpe": 0.7482410976117343,
+            "sortino": 1.146862688365757,
+            "volatility": 0.11607636819971007,
+            "max_drawdown": -0.1261261728853433,
+            "calmar": 0.6614774828517079,
+            "number_of_trades": 20,
+            "win_rate": 0.6,
+            "profit_factor": 2.381323701887612,
+            "turnover": 40.0,
+            "annualized_turnover": 19.726027397260275,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 251,
+            "current_drawdown_duration": 251,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.08782643339959527,
+            "annualized_return": -0.12738888744976917,
+            "sharpe": -0.7790539553200098,
+            "sortino": -1.0740018473110422,
+            "volatility": 0.15877427685089154,
+            "max_drawdown": -0.16275110096771042,
+            "calmar": -0.7827221241043583,
+            "number_of_trades": 7,
+            "win_rate": 0.5714285714285714,
+            "profit_factor": 0.8582479900162612,
+            "turnover": 15.0,
+            "annualized_turnover": 22.235294117647058,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 103,
+            "current_drawdown_duration": 52,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": -0.14797481651316133,
+            "annualized_return": -0.21021506315972951,
+            "sharpe": -1.4067086707769867,
+            "sortino": -1.8452551001752473,
+            "volatility": 0.15876495260571566,
+            "max_drawdown": -0.24894542053599245,
+            "calmar": -0.8444222942809132,
+            "number_of_trades": 7,
+            "win_rate": 0.5714285714285714,
+            "profit_factor": 0.5039947720386911,
+            "turnover": 15.0,
+            "annualized_turnover": 22.105263157894736,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 171,
+            "current_drawdown_duration": 171,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": null,
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": -0.14797481651316133,
+          "annualized_return": -0.21021506315972951,
+          "sharpe": -1.4067086707769867,
+          "sortino": -1.8452551001752473,
+          "volatility": 0.15876495260571566,
+          "max_drawdown": -0.24894542053599245,
+          "calmar": -0.8444222942809132,
+          "number_of_trades": 7,
+          "win_rate": 0.5714285714285714,
+          "profit_factor": 0.5039947720386911,
+          "turnover": 15.0,
+          "annualized_turnover": 22.105263157894736,
+          "total_transaction_costs": 0.0,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 171,
+          "current_drawdown_duration": 171,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.37683095082243545,
+            "upper": 0.15986165921750517
+          },
+          "annualized_return": {
+            "lower": -0.5019030053971603,
+            "upper": 0.24426930878384037
+          },
+          "sharpe": {
+            "lower": -4.551622085519578,
+            "upper": 1.5824556083502397,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.4542107044581293,
+          "upper": 0.5941185343375193
+        },
+        "annualized_return": {
+          "lower": -0.16397615212379124,
+          "upper": 0.14789050216237826
+        },
+        "sharpe": {
+          "lower": -1.2686324748949378,
+          "upper": 1.0609412153167657,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close.",
+        "Final test segment has fewer than 10 completed trades; out-of-sample evidence is limited."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "zero_cost",
+      "strategy": "ridge",
+      "run_id": "c3e4ce475d1145238d2a45e015dcb1b5",
+      "created_at": "2026-12-15T13:37:12.769536+00:00",
+      "config": {
+        "strategy": "ridge",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 0.0,
+        "slippage_bps": 0.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": 0.10077279915525511,
+        "annualized_return": 0.028805125822918335,
+        "sharpe": 0.2677616874563,
+        "sortino": 0.38836789710720326,
+        "volatility": 0.14553164268817248,
+        "max_drawdown": -0.3493418005214037,
+        "calmar": 0.08245542268324539,
+        "number_of_trades": 51,
+        "win_rate": 0.49019607843137253,
+        "profit_factor": 1.136389017940363,
+        "turnover": 103.0,
+        "annualized_turnover": 30.464788732394368,
+        "total_transaction_costs": 0.0,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 631,
+        "current_drawdown_duration": 631,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": 0.36336739516018424,
+            "annualized_return": 0.16515699190907895,
+            "sharpe": 1.0426402013555678,
+            "sortino": 1.5895485204282078,
+            "volatility": 0.15867585623830346,
+            "max_drawdown": -0.15550624448455946,
+            "calmar": 1.0620601922225557,
+            "number_of_trades": 31,
+            "win_rate": 0.6451612903225806,
+            "profit_factor": 2.1895125525905925,
+            "turnover": 62.0,
+            "annualized_turnover": 30.575342465753426,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 290,
+            "current_drawdown_duration": 290,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.17587741439106336,
+            "annualized_return": -0.24929342089176618,
+            "sharpe": -2.732718705736987,
+            "sortino": -3.050058982118623,
+            "volatility": 0.10292716499791092,
+            "max_drawdown": -0.19048764831010503,
+            "calmar": -1.3087117359227831,
+            "number_of_trades": 9,
+            "win_rate": 0.1111111111111111,
+            "profit_factor": 0.037074802227577947,
+            "turnover": 19.0,
+            "annualized_turnover": 28.16470588235294,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 162,
+            "current_drawdown_duration": 162,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": -0.02030031316235297,
+            "annualized_return": -0.029771898294913387,
+            "sharpe": -0.14817737135732872,
+            "sortino": -0.2133052510625914,
+            "volatility": 0.1390834019361145,
+            "max_drawdown": -0.11311872268291724,
+            "calmar": -0.2631916060294184,
+            "number_of_trades": 10,
+            "win_rate": 0.4,
+            "profit_factor": 2.176460784259275,
+            "turnover": 22.0,
+            "annualized_turnover": 32.421052631578945,
+            "total_transaction_costs": 0.0,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 171,
+            "current_drawdown_duration": 171,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": {
+        "feature_start": "2021-01-29",
+        "feature_end": "2021-07-23",
+        "label_end": "2021-07-27",
+        "first_prediction": "2021-07-27",
+        "refit_every_bars": 20
+      },
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": -0.02030031316235297,
+          "annualized_return": -0.029771898294913387,
+          "sharpe": -0.14817737135732872,
+          "sortino": -0.2133052510625914,
+          "volatility": 0.1390834019361145,
+          "max_drawdown": -0.11311872268291724,
+          "calmar": -0.2631916060294184,
+          "number_of_trades": 10,
+          "win_rate": 0.4,
+          "profit_factor": 2.176460784259275,
+          "turnover": 22.0,
+          "annualized_turnover": 32.421052631578945,
+          "total_transaction_costs": 0.0,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 171,
+          "current_drawdown_duration": 171,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.20006314321490368,
+            "upper": 0.19771735910302166
+          },
+          "annualized_return": {
+            "lower": -0.2803278006271447,
+            "upper": 0.3045765256922821
+          },
+          "sharpe": {
+            "lower": -2.2178731009983035,
+            "upper": 1.8986869633963137,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.3257901659271881,
+          "upper": 0.9180079545041331
+        },
+        "annualized_return": {
+          "lower": -0.1100575439842489,
+          "upper": 0.21243922601468854
+        },
+        "sharpe": {
+          "lower": -0.7692379305780245,
+          "upper": 1.303603953880218,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "baseline_10bps",
+      "strategy": "momentum",
+      "run_id": "10e930492e3e4756ac0abc8d33b9f2c6",
+      "created_at": "2026-12-15T13:37:13.228254+00:00",
+      "config": {
+        "strategy": "momentum",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 5.0,
+        "slippage_bps": 5.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.08299018209083611,
+        "annualized_return": -0.025299522567952815,
+        "sharpe": -0.10647356242730119,
+        "sortino": -0.15403832488310018,
+        "volatility": 0.14380671389053917,
+        "max_drawdown": -0.3606987948496225,
+        "calmar": -0.07014030246067315,
+        "number_of_trades": 34,
+        "win_rate": 0.23529411764705882,
+        "profit_factor": 0.5375848467917248,
+        "turnover": 70.0,
+        "annualized_turnover": 20.704225352112676,
+        "total_transaction_costs": 8155.007661819557,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 768,
+        "current_drawdown_duration": 768,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": -0.020032498144302555,
+            "annualized_return": -0.009929704457158772,
+            "sharpe": 0.01009820354667332,
+            "sortino": 0.014524595134727954,
+            "volatility": 0.1519667447346857,
+            "max_drawdown": -0.2720493341095674,
+            "calmar": -0.036499646248571965,
+            "number_of_trades": 19,
+            "win_rate": 0.21052631578947367,
+            "profit_factor": 0.4879644574486909,
+            "turnover": 40.0,
+            "annualized_turnover": 19.726027397260275,
+            "total_transaction_costs": 5117.656208122517,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 427,
+            "current_drawdown_duration": 427,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.1504726965432131,
+            "annualized_return": -0.21473575424123978,
+            "sharpe": -1.855873203651903,
+            "sortino": -2.5288333971246626,
+            "volatility": 0.12595823655767727,
+            "max_drawdown": -0.15970398159106364,
+            "calmar": -1.3445861030008002,
+            "number_of_trades": 7,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 0.07425336310560865,
+            "turnover": 15.0,
+            "annualized_turnover": 22.235294117647058,
+            "total_transaction_costs": 1503.4152825889225,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 169,
+            "current_drawdown_duration": 169,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": 0.10150118908692428,
+            "annualized_return": 0.15311491038440098,
+            "sharpe": 1.124198476714709,
+            "sortino": 1.7641740861088684,
+            "volatility": 0.13478066471995662,
+            "max_drawdown": -0.11964375319132353,
+            "calmar": 1.2797568305931808,
+            "number_of_trades": 7,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 1.404685204695391,
+            "turnover": 15.0,
+            "annualized_turnover": 22.105263157894736,
+            "total_transaction_costs": 1533.9361711081183,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 94,
+            "current_drawdown_duration": 94,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": null,
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": 0.10150118908692428,
+          "annualized_return": 0.15311491038440098,
+          "sharpe": 1.124198476714709,
+          "sortino": 1.7641740861088684,
+          "volatility": 0.13478066471995662,
+          "max_drawdown": -0.11964375319132353,
+          "calmar": 1.2797568305931808,
+          "number_of_trades": 7,
+          "win_rate": 0.2857142857142857,
+          "profit_factor": 1.404685204695391,
+          "turnover": 15.0,
+          "annualized_turnover": 22.105263157894736,
+          "total_transaction_costs": 1533.9361711081183,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 94,
+          "current_drawdown_duration": 94,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.09404504018292573,
+            "upper": 0.42043876982556383
+          },
+          "annualized_return": {
+            "lower": -0.1354528490622716,
+            "upper": 0.6773460002739828
+          },
+          "sharpe": {
+            "lower": -1.0998773211053376,
+            "upper": 3.6995854987948618,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.45769234806780446,
+          "upper": 0.6345341474163888
+        },
+        "annualized_return": {
+          "lower": -0.165557097467475,
+          "upper": 0.15642250439351918
+        },
+        "sharpe": {
+          "lower": -1.215375438506632,
+          "upper": 1.0020445620543577,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close.",
+        "Final test segment has fewer than 10 completed trades; out-of-sample evidence is limited."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "baseline_10bps",
+      "strategy": "mean_reversion",
+      "run_id": "4050592420f348c2bfb622f202b084a5",
+      "created_at": "2026-12-15T13:37:13.229230+00:00",
+      "config": {
+        "strategy": "mean_reversion",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 5.0,
+        "slippage_bps": 5.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.14752394615638645,
+        "annualized_return": -0.04611164123847851,
+        "sharpe": -0.2827145804688136,
+        "sortino": -0.39836454395437587,
+        "volatility": 0.13484937643561476,
+        "max_drawdown": -0.3896413051033142,
+        "calmar": -0.11834382195761282,
+        "number_of_trades": 35,
+        "win_rate": 0.5714285714285714,
+        "profit_factor": 0.7646069850866977,
+        "turnover": 70.0,
+        "annualized_turnover": 20.704225352112676,
+        "total_transaction_costs": 7998.041466337052,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 592,
+        "current_drawdown_duration": 592,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": 0.13028412336150783,
+            "annualized_return": 0.06225678761111863,
+            "sharpe": 0.578651816126115,
+            "sortino": 0.8774915634584706,
+            "volatility": 0.11595931686812531,
+            "max_drawdown": -0.13655517495849537,
+            "calmar": 0.45590939801469244,
+            "number_of_trades": 20,
+            "win_rate": 0.6,
+            "profit_factor": 1.9093752173954517,
+            "turnover": 40.0,
+            "annualized_turnover": 19.726027397260275,
+            "total_transaction_costs": 4881.940935828723,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 251,
+            "current_drawdown_duration": 251,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.1014136724706987,
+            "annualized_return": -0.14658702339097326,
+            "sharpe": -0.9169986356156451,
+            "sortino": -1.2567192460367214,
+            "volatility": 0.15908031081191917,
+            "max_drawdown": -0.1627511009677104,
+            "calmar": -0.9006822228505597,
+            "number_of_trades": 7,
+            "win_rate": 0.5714285714285714,
+            "profit_factor": 0.7707998390805592,
+            "turnover": 15.0,
+            "annualized_turnover": 22.235294117647058,
+            "total_transaction_costs": 1756.329723542808,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 103,
+            "current_drawdown_duration": 52,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": -0.1606661181321963,
+            "annualized_return": -0.22749046372515078,
+            "sharpe": -1.5467062819364676,
+            "sortino": -2.019990364998399,
+            "volatility": 0.15868730187603697,
+            "max_drawdown": -0.2534404972039148,
+            "calmar": -0.897608970290628,
+            "number_of_trades": 7,
+            "win_rate": 0.5714285714285714,
+            "profit_factor": 0.4469778214267239,
+            "turnover": 15.0,
+            "annualized_turnover": 22.105263157894736,
+            "total_transaction_costs": 1359.7708069655214,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 171,
+            "current_drawdown_duration": 171,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": null,
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": -0.1606661181321963,
+          "annualized_return": -0.22749046372515078,
+          "sharpe": -1.5467062819364676,
+          "sortino": -2.019990364998399,
+          "volatility": 0.15868730187603697,
+          "max_drawdown": -0.2534404972039148,
+          "calmar": -0.897608970290628,
+          "number_of_trades": 7,
+          "win_rate": 0.5714285714285714,
+          "profit_factor": 0.4469778214267239,
+          "turnover": 15.0,
+          "annualized_turnover": 22.105263157894736,
+          "total_transaction_costs": 1359.7708069655214,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 171,
+          "current_drawdown_duration": 171,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.38423990789779644,
+            "upper": 0.14229924021785648
+          },
+          "annualized_return": {
+            "lower": -0.5106054717080987,
+            "upper": 0.21660419191680072
+          },
+          "sharpe": {
+            "lower": -4.564808977966318,
+            "upper": 1.3455353729787938,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.48364264485304814,
+          "upper": 0.4687401251896875
+        },
+        "annualized_return": {
+          "lower": -0.17757179478533616,
+          "upper": 0.12041286439925547
+        },
+        "sharpe": {
+          "lower": -1.4355435270456756,
+          "upper": 0.8999284898641216,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close.",
+        "Strategy underperforms frictionless buy-and-hold over the same evaluation period after strategy costs.",
+        "Final test segment has fewer than 10 completed trades; out-of-sample evidence is limited."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "baseline_10bps",
+      "strategy": "ridge",
+      "run_id": "e2a2c54751fc4448b9e0426643b69f62",
+      "created_at": "2026-12-15T13:37:13.253519+00:00",
+      "config": {
+        "strategy": "ridge",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 5.0,
+        "slippage_bps": 5.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.007014340405462359,
+        "annualized_return": -0.002079808663209818,
+        "sharpe": 0.05844972424872255,
+        "sortino": 0.08413448770846174,
+        "volatility": 0.1457525420762576,
+        "max_drawdown": -0.39939082102737167,
+        "calmar": -0.005207452334181915,
+        "number_of_trades": 51,
+        "win_rate": 0.49019607843137253,
+        "profit_factor": 0.9920423334510021,
+        "turnover": 103.0,
+        "annualized_turnover": 30.464788732394368,
+        "total_transaction_costs": 12448.065733634188,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 631,
+        "current_drawdown_duration": 631,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": 0.28136593365809376,
+            "annualized_return": 0.13005374620432134,
+            "sharpe": 0.8486069756519178,
+            "sortino": 1.2850991589011962,
+            "volatility": 0.15893925042108767,
+            "max_drawdown": -0.17057861106921718,
+            "calmar": 0.7624270439835408,
+            "number_of_trades": 31,
+            "win_rate": 0.6451612903225806,
+            "profit_factor": 1.8691021361146196,
+            "turnover": 62.0,
+            "annualized_turnover": 30.575342465753426,
+            "total_transaction_costs": 8172.49278979661,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 290,
+            "current_drawdown_duration": 290,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.1913956139455407,
+            "annualized_return": -0.27015216232485023,
+            "sharpe": -2.9924829462511804,
+            "sortino": -3.3095030291858674,
+            "volatility": 0.10338169917724584,
+            "max_drawdown": -0.20413981315576224,
+            "calmar": -1.323368323643558,
+            "number_of_trades": 9,
+            "win_rate": 0.1111111111111111,
+            "profit_factor": 0.023936537924651898,
+            "turnover": 19.0,
+            "annualized_turnover": 28.16470588235294,
+            "total_transaction_costs": 2208.949596003903,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 163,
+            "current_drawdown_duration": 163,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": -0.04162889724186273,
+            "annualized_return": -0.06073850179793993,
+            "sharpe": -0.3815769835564874,
+            "sortino": -0.5448286616822102,
+            "volatility": 0.13902316348671828,
+            "max_drawdown": -0.130688847548001,
+            "calmar": -0.46475657975047296,
+            "number_of_trades": 10,
+            "win_rate": 0.4,
+            "profit_factor": 1.7650919845017117,
+            "turnover": 22.0,
+            "annualized_turnover": 32.421052631578945,
+            "total_transaction_costs": 2066.6233478336762,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 171,
+            "current_drawdown_duration": 171,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": {
+        "feature_start": "2021-01-29",
+        "feature_end": "2021-07-23",
+        "label_end": "2021-07-27",
+        "first_prediction": "2021-07-27",
+        "refit_every_bars": 20
+      },
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": -0.04162889724186273,
+          "annualized_return": -0.06073850179793993,
+          "sharpe": -0.3815769835564874,
+          "sortino": -0.5448286616822102,
+          "volatility": 0.13902316348671828,
+          "max_drawdown": -0.130688847548001,
+          "calmar": -0.46475657975047296,
+          "number_of_trades": 10,
+          "win_rate": 0.4,
+          "profit_factor": 1.7650919845017117,
+          "turnover": 22.0,
+          "annualized_turnover": 32.421052631578945,
+          "total_transaction_costs": 2066.6233478336762,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 171,
+          "current_drawdown_duration": 171,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.21447781380813666,
+            "upper": 0.1695050488305094
+          },
+          "annualized_return": {
+            "lower": -0.29935718687496593,
+            "upper": 0.2595448095571459
+          },
+          "sharpe": {
+            "lower": -2.4609806893746025,
+            "upper": 1.786920600038501,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.4072771200136402,
+          "upper": 0.7173490672105225
+        },
+        "annualized_return": {
+          "lower": -0.143326586079295,
+          "upper": 0.17345168621373713
+        },
+        "sharpe": {
+          "lower": -1.0392683147483575,
+          "upper": 1.0952202908155613,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "stress_50bps",
+      "strategy": "momentum",
+      "run_id": "fcad5d2061da49eaa8212953018d0043",
+      "created_at": "2026-12-15T13:37:13.704494+00:00",
+      "config": {
+        "strategy": "momentum",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 25.0,
+        "slippage_bps": 25.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.30752282692128974,
+        "annualized_return": -0.10299269123334412,
+        "sharpe": -0.6733657518387862,
+        "sortino": -0.9490880745634735,
+        "volatility": 0.1456633904109755,
+        "max_drawdown": -0.4893413365356572,
+        "calmar": -0.21047208470572212,
+        "number_of_trades": 34,
+        "win_rate": 0.11764705882352941,
+        "profit_factor": 0.3391073637041168,
+        "turnover": 70.0,
+        "annualized_turnover": 20.704225352112676,
+        "total_transaction_costs": 34418.043100009585,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 768,
+        "current_drawdown_duration": 768,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": -0.16532890408552403,
+            "annualized_return": -0.08526509145992334,
+            "sharpe": -0.5047574884930337,
+            "sortino": -0.7125084691308138,
+            "volatility": 0.15331313082683767,
+            "max_drawdown": -0.37498496674952114,
+            "calmar": -0.22738269269572584,
+            "number_of_trades": 19,
+            "win_rate": 0.10526315789473684,
+            "profit_factor": 0.3246123062520519,
+            "turnover": 40.0,
+            "annualized_turnover": 19.726027397260275,
+            "total_transaction_costs": 22736.529617076372,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 427,
+            "current_drawdown_duration": 427,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.20008980999986467,
+            "annualized_return": -0.28175455402160443,
+            "sharpe": -2.5285442709002273,
+            "sortino": -3.3211434079804696,
+            "volatility": 0.1276063966513903,
+            "max_drawdown": -0.2022901664862985,
+            "calmar": -1.392823778414796,
+            "number_of_trades": 7,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "turnover": 15.0,
+            "annualized_turnover": 22.235294117647058,
+            "total_transaction_costs": 5960.366993820356,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 169,
+            "current_drawdown_duration": 169,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": 0.03716740105071415,
+            "annualized_return": 0.05525206807030178,
+            "sharpe": 0.45695484615847326,
+            "sortino": 0.6835819399452698,
+            "volatility": 0.1385725066831374,
+            "max_drawdown": -0.15426486061807007,
+            "calmar": 0.35816366636531183,
+            "number_of_trades": 7,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 0.9066756986816356,
+            "turnover": 15.0,
+            "annualized_turnover": 22.105263157894736,
+            "total_transaction_costs": 5721.14648911286,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 94,
+            "current_drawdown_duration": 94,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": null,
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": 0.03716740105071415,
+          "annualized_return": 0.05525206807030178,
+          "sharpe": 0.45695484615847326,
+          "sortino": 0.6835819399452698,
+          "volatility": 0.1385725066831374,
+          "max_drawdown": -0.15426486061807007,
+          "calmar": 0.35816366636531183,
+          "number_of_trades": 7,
+          "win_rate": 0.2857142857142857,
+          "profit_factor": 0.9066756986816356,
+          "turnover": 15.0,
+          "annualized_turnover": 22.105263157894736,
+          "total_transaction_costs": 5721.14648911286,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 94,
+          "current_drawdown_duration": 94,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.15827094595649946,
+            "upper": 0.3460088664550094
+          },
+          "annualized_return": {
+            "lower": -0.22423956423827038,
+            "upper": 0.549443994766825
+          },
+          "sharpe": {
+            "lower": -1.9100022711173932,
+            "upper": 3.1552475802454176,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.6207981033953403,
+          "upper": 0.17948119566231802
+        },
+        "annualized_return": {
+          "lower": -0.24934467340688943,
+          "upper": 0.050036477975974054
+        },
+        "sharpe": {
+          "lower": -1.8991498441738008,
+          "upper": 0.4035389110740135,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close.",
+        "Strategy underperforms frictionless buy-and-hold over the same evaluation period after strategy costs.",
+        "Final test segment has fewer than 10 completed trades; out-of-sample evidence is limited."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "stress_50bps",
+      "strategy": "mean_reversion",
+      "run_id": "7b0ceee3901d412584747a66a27d513c",
+      "created_at": "2026-12-15T13:37:13.705575+00:00",
+      "config": {
+        "strategy": "mean_reversion",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 25.0,
+        "slippage_bps": 25.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.3562553024471596,
+        "annualized_return": -0.12214588033156329,
+        "sharpe": -0.8878552321022097,
+        "sortino": -1.2088274025174954,
+        "volatility": 0.1362437161264541,
+        "max_drawdown": -0.4850203266934952,
+        "calmar": -0.2518366212902092,
+        "number_of_trades": 35,
+        "win_rate": 0.4,
+        "profit_factor": 0.4493895839325606,
+        "turnover": 70.0,
+        "annualized_turnover": 20.704225352112676,
+        "total_transaction_costs": 33771.400489227744,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 592,
+        "current_drawdown_duration": 592,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": -0.03729921027544169,
+            "annualized_return": -0.01857133797881262,
+            "sharpe": -0.10175951941943757,
+            "sortino": -0.1465197793537787,
+            "volatility": 0.11706118650794435,
+            "max_drawdown": -0.1825938982886616,
+            "calmar": -0.10170842592698966,
+            "number_of_trades": 20,
+            "win_rate": 0.35,
+            "profit_factor": 0.822021848007592,
+            "turnover": 40.0,
+            "annualized_turnover": 19.726027397260275,
+            "total_transaction_costs": 21686.849736189233,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 251,
+            "current_drawdown_duration": 251,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.15389610544512627,
+            "annualized_return": -0.21942201329180705,
+            "sharpe": -1.4521364180881315,
+            "sortino": -1.9354167117559915,
+            "volatility": 0.16156004586197967,
+            "max_drawdown": -0.16822277587733014,
+            "calmar": -1.304353778181689,
+            "number_of_trades": 7,
+            "win_rate": 0.5714285714285714,
+            "profit_factor": 0.4826967714974591,
+            "turnover": 15.0,
+            "annualized_turnover": 22.235294117647058,
+            "total_transaction_costs": 6985.603737241096,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 156,
+            "current_drawdown_duration": 156,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": -0.20968787914586648,
+            "annualized_return": -0.2930519947172369,
+            "sharpe": -2.0912273242821,
+            "sortino": -2.67890143554642,
+            "volatility": 0.15965222322583164,
+            "max_drawdown": -0.27222681667420384,
+            "calmar": -1.076499362911613,
+            "number_of_trades": 7,
+            "win_rate": 0.42857142857142855,
+            "profit_factor": 0.26412021307629185,
+            "turnover": 15.0,
+            "annualized_turnover": 22.105263157894736,
+            "total_transaction_costs": 5098.947015797417,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 171,
+            "current_drawdown_duration": 171,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": null,
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": -0.20968787914586648,
+          "annualized_return": -0.2930519947172369,
+          "sharpe": -2.0912273242821,
+          "sortino": -2.67890143554642,
+          "volatility": 0.15965222322583164,
+          "max_drawdown": -0.27222681667420384,
+          "calmar": -1.076499362911613,
+          "number_of_trades": 7,
+          "win_rate": 0.42857142857142855,
+          "profit_factor": 0.26412021307629185,
+          "turnover": 15.0,
+          "annualized_turnover": 22.105263157894736,
+          "total_transaction_costs": 5098.947015797417,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 171,
+          "current_drawdown_duration": 171,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.41294757078551597,
+            "upper": 0.06053930601498084
+          },
+          "annualized_return": {
+            "lower": -0.5438551409713696,
+            "upper": 0.09048173700094489
+          },
+          "sharpe": {
+            "lower": -4.855859051022405,
+            "upper": 0.6620927328990912,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.61191805840544,
+          "upper": 0.061505119056375034
+        },
+        "annualized_return": {
+          "lower": -0.24418766821158008,
+          "upper": 0.01781090083749946
+        },
+        "sharpe": {
+          "lower": -1.9530139822774286,
+          "upper": 0.19462460288521477,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close.",
+        "Strategy underperforms frictionless buy-and-hold over the same evaluation period after strategy costs.",
+        "Final test segment has fewer than 10 completed trades; out-of-sample evidence is limited."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "stress_50bps",
+      "strategy": "ridge",
+      "run_id": "22486336984f4effa65778e2d71814d1",
+      "created_at": "2026-12-15T13:37:13.709735+00:00",
+      "config": {
+        "strategy": "ridge",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 25.0,
+        "slippage_bps": 25.0,
+        "initial_capital": 100000.0,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 1.0,
+        "max_position_size": 1.0,
+        "volatility_target": null,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": -0.3431366874444477,
+        "annualized_return": -0.11689217246594277,
+        "sharpe": -0.7630613124767541,
+        "sortino": -1.0568659893516463,
+        "volatility": 0.1484483770585642,
+        "max_drawdown": -0.5642881548478567,
+        "calmar": -0.20714978945014226,
+        "number_of_trades": 51,
+        "win_rate": 0.2549019607843137,
+        "profit_factor": 0.5929569964118004,
+        "turnover": 103.0,
+        "annualized_turnover": 30.464788732394368,
+        "total_transaction_costs": 51733.20412216339,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 631,
+        "current_drawdown_duration": 631,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": -0.0008195917112573598,
+            "annualized_return": -0.0004042661989133554,
+            "sharpe": 0.07804886162486828,
+            "sortino": 0.11410632266401535,
+            "volatility": 0.16166124661070058,
+            "max_drawdown": -0.2773872735252922,
+            "calmar": -0.0014574071613869279,
+            "number_of_trades": 31,
+            "win_rate": 0.3548387096774194,
+            "profit_factor": 0.9980376958954686,
+            "turnover": 62.0,
+            "annualized_turnover": 30.575342465753426,
+            "total_transaction_costs": 36248.74476516323,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 290,
+            "current_drawdown_duration": 290,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.2507437909820505,
+            "annualized_return": -0.3481345977672243,
+            "sharpe": -3.9220305522539407,
+            "sortino": -4.1812748007094545,
+            "volatility": 0.10753508842414289,
+            "max_drawdown": -0.25921155212129854,
+            "calmar": -1.3430520164638111,
+            "number_of_trades": 9,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "turnover": 19.0,
+            "annualized_turnover": 28.16470588235294,
+            "total_transaction_costs": 8323.128727269199,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 168,
+            "current_drawdown_duration": 168,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": -0.1225937056421488,
+            "annualized_return": -0.17530030173205663,
+            "sharpe": -1.298168456621671,
+            "sortino": -1.776954026958157,
+            "volatility": 0.14081696740739236,
+            "max_drawdown": -0.19771790177962764,
+            "calmar": -0.8866182584086028,
+            "number_of_trades": 10,
+            "win_rate": 0.2,
+            "profit_factor": 0.8707874524313862,
+            "turnover": 22.0,
+            "annualized_turnover": 32.421052631578945,
+            "total_transaction_costs": 7161.330629730959,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 171,
+            "current_drawdown_duration": 171,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": {
+        "feature_start": "2021-01-29",
+        "feature_end": "2021-07-23",
+        "label_end": "2021-07-27",
+        "first_prediction": "2021-07-27",
+        "refit_every_bars": 20
+      },
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": -0.1225937056421488,
+          "annualized_return": -0.17530030173205663,
+          "sharpe": -1.298168456621671,
+          "sortino": -1.776954026958157,
+          "volatility": 0.14081696740739236,
+          "max_drawdown": -0.19771790177962764,
+          "calmar": -0.8866182584086028,
+          "number_of_trades": 10,
+          "win_rate": 0.2,
+          "profit_factor": 0.8707874524313862,
+          "turnover": 22.0,
+          "annualized_turnover": 32.421052631578945,
+          "total_transaction_costs": 7161.330629730959,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 171,
+          "current_drawdown_duration": 171,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.29779579915776055,
+            "upper": 0.10089753721574723
+          },
+          "annualized_return": {
+            "lower": -0.4060695779422693,
+            "upper": 0.15218375486811905
+          },
+          "sharpe": {
+            "lower": -3.68176809624064,
+            "upper": 1.1860583435052965,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.6404353874397584,
+          "upper": 0.21242462369298834
+        },
+        "annualized_return": {
+          "lower": -0.26105845934125493,
+          "upper": 0.05862696902720697
+        },
+        "sharpe": {
+          "lower": -2.012022744146066,
+          "upper": 0.4486829522730323,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close.",
+        "Strategy underperforms frictionless buy-and-hold over the same evaluation period after strategy costs."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    },
+    {
+      "scenario": "sized_risk_demo",
+      "strategy": "ridge",
+      "run_id": "10a47178be854c23a050bc714ee600d7",
+      "created_at": "2026-12-15T13:37:14.051415+00:00",
+      "config": {
+        "strategy": "ridge",
+        "lookback": 20,
+        "threshold": 0.0,
+        "fee_bps": 5,
+        "slippage_bps": 5,
+        "initial_capital": 100000,
+        "train_window": 126,
+        "ridge_alpha": 1.0,
+        "annualization": 252,
+        "symbol": "SYNTH",
+        "evaluation_mode": "chronological",
+        "train_fraction": 0.6,
+        "validation_fraction": 0.2,
+        "random_seed": 42,
+        "rolling_window": 63,
+        "bootstrap_samples": 200,
+        "bootstrap_block": 10,
+        "position_size": 0.5,
+        "max_position_size": 0.4,
+        "volatility_target": 0.1,
+        "volatility_lookback": 20,
+        "drawdown_warning": 0.2,
+        "daily_loss_warning": 0.03,
+        "concentration_warning": 0.5
+      },
+      "metrics": {
+        "total_return": 0.0038989751878958645,
+        "annualized_return": 0.0011516382824970164,
+        "sharpe": 0.048816613435974675,
+        "sortino": 0.07019710236129807,
+        "volatility": 0.05810233715807809,
+        "max_drawdown": -0.18112330619686207,
+        "calmar": 0.00635831084733682,
+        "number_of_trades": 51,
+        "win_rate": 0.49019607843137253,
+        "profit_factor": 1.0157716614895027,
+        "turnover": 42.373221286083975,
+        "annualized_turnover": 12.532924605743148,
+        "total_transaction_costs": 4576.79144706975,
+        "benchmark_return": -0.1007347276142312,
+        "max_drawdown_duration": 631,
+        "current_drawdown_duration": 631,
+        "bars": 852,
+        "start": "2021-07-28",
+        "end": "2024-10-31"
+      },
+      "splits": {
+        "training": {
+          "start_index": 148,
+          "end_index_exclusive": 659,
+          "metrics": {
+            "total_return": 0.10888268099479674,
+            "annualized_return": 0.05228980946527904,
+            "sharpe": 0.8368613622885275,
+            "sortino": 1.2658695286927315,
+            "volatility": 0.0632978398820477,
+            "max_drawdown": -0.07074990484598978,
+            "calmar": 0.739079573027057,
+            "number_of_trades": 31,
+            "win_rate": 0.6451612903225806,
+            "profit_factor": 2.014103194314978,
+            "turnover": 25.693071521116472,
+            "annualized_turnover": 12.670555818632781,
+            "total_transaction_costs": 2874.571810007784,
+            "benchmark_return": 0.19994196745459053,
+            "max_drawdown_duration": 290,
+            "current_drawdown_duration": 290,
+            "bars": 511,
+            "start": "2021-07-28",
+            "end": "2023-07-12"
+          }
+        },
+        "validation": {
+          "start_index": 659,
+          "end_index_exclusive": 829,
+          "metrics": {
+            "total_return": -0.08055951178349749,
+            "annualized_return": -0.11706417787687447,
+            "sharpe": -2.9903110181389003,
+            "sortino": -3.3070526805201483,
+            "volatility": 0.041340139236916734,
+            "max_drawdown": -0.0864657881298157,
+            "calmar": -1.3538785733511127,
+            "number_of_trades": 9,
+            "win_rate": 0.1111111111111111,
+            "profit_factor": 0.022821038050287065,
+            "turnover": 7.703924855864698,
+            "annualized_turnover": 11.419935668693553,
+            "total_transaction_costs": 821.3725489002634,
+            "benchmark_return": -0.2133663851411776,
+            "max_drawdown_duration": 163,
+            "current_drawdown_duration": 163,
+            "bars": 170,
+            "start": "2023-07-13",
+            "end": "2024-03-06"
+          }
+        },
+        "test": {
+          "start_index": 829,
+          "end_index_exclusive": 1000,
+          "metrics": {
+            "total_return": -0.01535249210056094,
+            "annualized_return": -0.022542236177646634,
+            "sharpe": -0.38289463006900054,
+            "sortino": -0.5468079846825451,
+            "volatility": 0.0555401183082501,
+            "max_drawdown": -0.05336145052909445,
+            "calmar": -0.42244421682944794,
+            "number_of_trades": 10,
+            "win_rate": 0.4,
+            "profit_factor": 1.7999206538838886,
+            "turnover": 8.9762249091028,
+            "annualized_turnover": 13.22812091867781,
+            "total_transaction_costs": 880.8470881617021,
+            "benchmark_return": -0.04730238408840058,
+            "max_drawdown_duration": 171,
+            "current_drawdown_duration": 171,
+            "bars": 171,
+            "start": "2024-03-07",
+            "end": "2024-10-31"
+          }
+        }
+      },
+      "initial_fit_period": {
+        "feature_start": "2021-01-29",
+        "feature_end": "2021-07-23",
+        "label_end": "2021-07-27",
+        "first_prediction": "2021-07-27",
+        "refit_every_bars": 20
+      },
+      "out_of_sample": {
+        "status": "chronological_prequential",
+        "metrics": {
+          "total_return": -0.01535249210056094,
+          "annualized_return": -0.022542236177646634,
+          "sharpe": -0.38289463006900054,
+          "sortino": -0.5468079846825451,
+          "volatility": 0.0555401183082501,
+          "max_drawdown": -0.05336145052909445,
+          "calmar": -0.42244421682944794,
+          "number_of_trades": 10,
+          "win_rate": 0.4,
+          "profit_factor": 1.7999206538838886,
+          "turnover": 8.9762249091028,
+          "annualized_turnover": 13.22812091867781,
+          "total_transaction_costs": 880.8470881617021,
+          "benchmark_return": -0.04730238408840058,
+          "max_drawdown_duration": 171,
+          "current_drawdown_duration": 171,
+          "bars": 171,
+          "start": "2024-03-07",
+          "end": "2024-10-31"
+        },
+        "confidence_intervals": {
+          "method": "circular moving-block percentile",
+          "confidence": 0.95,
+          "samples": 200,
+          "block_length": 10,
+          "seed": 43,
+          "total_return": {
+            "lower": -0.09031278676967669,
+            "upper": 0.06694752036153537
+          },
+          "annualized_return": {
+            "lower": -0.13019896037518489,
+            "upper": 0.10020592854260325
+          },
+          "sharpe": {
+            "lower": -2.4542353967597155,
+            "upper": 1.7830795527265542,
+            "defined_replicates": 200
+          },
+          "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+        }
+      },
+      "confidence_intervals": {
+        "method": "circular moving-block percentile",
+        "confidence": 0.95,
+        "samples": 200,
+        "block_length": 10,
+        "seed": 42,
+        "total_return": {
+          "lower": -0.18283745140403487,
+          "upper": 0.24914984929874442
+        },
+        "annualized_return": {
+          "lower": -0.057973621688944474,
+          "upper": 0.06801199789656907
+        },
+        "sharpe": {
+          "lower": -1.045408325212965,
+          "upper": 1.0836850512187741,
+          "defined_replicates": 200
+        },
+        "limitations": "Conditional on observed returns and block length; does not account for model selection, refitting uncertainty or regime changes. Not a forecast."
+      },
+      "warnings": [
+        "Split labels do not certify an untouched holdout. Parameters are user-selected; adaptive ML updates use only labels known at each close."
+      ],
+      "environment": {
+        "python": "3.13.12",
+        "numpy": "2.5.1"
+      }
+    }
+  ],
+  "source_sha256": {
+    "__init__.py": "3c365d63e01c2b6cbe07018e4e68cb506eb32e4b52cb879a63d304e9f18ef064",
+    "__main__.py": "d6fbfe1fda833f33ea94348e07c6961fcb5b11fec04f3c801576c169cf7841e8",
+    "app.py": "206c94451125ff06620927174c9ae0b7f42a99e09e44a3a6ed107116fe59ff97",
+    "data.py": "91bd649f65b3a74477daa23f79f4091d4760888a9ad1a8455adb5bb88f0b093c",
+    "engine.py": "e80845324d47dea1a41ef0e66e29ccc73231853a82d4c4517fcea265877b0ee4",
+    "errors.py": "6550799ddd0d90d767bbf44778ad35deb8aaee9c7fb8f5af1eb66c06741730c4",
+    "limits.py": "355ff94ce138da7eaf4fdf59d6bb995941fb9e3d63f42ee54fe109aeae2977ce",
+    "portfolio.py": "81586343e56bcf7211a5e809abbd049b5953dccd5eefc9aacfbd658aff51765f",
+    "research.py": "ea01d988a16a093085019328cd2eacadb32dc83f845d889cdc8c4d229fa50446",
+    "security.py": "552b1b9c334b6505b436285de3b3020e0fe4d536fee39b8b02a158ca9ba2816d",
+    "store.py": "4996bbebeccd6ebe0bd6295b6fa7894f0dddee24b117c84c7d6b75423286f01e"
+  },
+  "dataset": {
+    "id": "302cc07159de4b0ea749b4f3af801964",
+    "name": "SYNTH \u00b7 synthetic daily market",
+    "created_at": "2026-12-15T13:37:12.455296+00:00",
+    "fingerprint": "edf185f4f3965046a987eb03678306cb8e798aa0fa8b2ab31cfc04f44f77cc05",
+    "row_count": 1000,
+    "start": "2021-01-01",
+    "end": "2024-10-31"
+  }
+}
